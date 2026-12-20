@@ -62,6 +62,24 @@ section#body-dispatch>a.body-dispatch-call {color:#fff!important;background:#204
 section#body-dispatch>a.body-dispatch-call:hover,section#body-dispatch>a.body-dispatch-call:focus-visible {color:#fff!important;background:#162f3c!important}
 section#body-dispatch>a.body-dispatch-call:focus-visible {outline:2px solid white!important;outline-offset:2px;box-shadow:0 0 0 5px #273743!important}
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-trim-previous] { padding-block-end:clamp(.8rem,1.18vw,1.05rem) !important; margin-block-end:0 !important; }
+[data-dispatch-trim-next] { padding-block-start:clamp(.8rem,1.18vw,1.05rem) !important; margin-block-start:0 !important; }
+[data-dispatch-trim-top] { margin-block-start:clamp(.5rem,.8vw,.8rem) !important; }
+[data-dispatch-trim-end] { margin-block-end:clamp(.5rem,.8vw,.8rem) !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -98,9 +116,9 @@ section#body-dispatch>a.body-dispatch-call:focus-visible {outline:2px solid whit
 <div class="pagehead has-hero"><img alt="New tank water heater standing in a drain pan in a garage with copper supply lines attached" class="hero-bg" decoding="async" fetchpriority="high" height="800" src="/img/water-heater-replacement.webp" width="1200"/><div class="wrap"><nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="/">Home</a></li><li><a href="/plumbing-services/">Plumbing Services</a></li><li aria-current="page">Water Heater Replacement</li></ol></nav><span class="sr-only">.</span><div class="badge-row"><span class="badge">24/7 Emergency Line Open</span><span class="sr-only">.</span></div><h1>Emergency Water Heater Replacement in Bedford, NH</h1>
 <div class="service-hero-early-call"><a class="btn" href="tel:16038159179">Call (603) 815-9179</a></div>
 <p class="service-hero-intake">When you call about replacing a heater, tell us what failed and whether the existing unit uses gas or electricity.</p><span class="sr-only">.</span><p class="lede">A tank that has split, flooded the floor or died completely is an emergency, and our 24/7 line is answered at any hour. While you wait, shut off power or gas to the heater, close the cold-water valve above it and keep the area clear.</p><p class="lede">Water heater replacement is the removal of a failed or end-of-life unit and the installation of a new one that fits the home's demand, fuel and venting. In Bedford, NH most replacements are like-for-like tanks, with growing interest in heat pump and tankless models.</p><div class="hero-ctas"><a class="btn" href="tel:16038159179">Call (603) 815-9179</a><span class="sr-only">.</span></div></div></div>
-<section class="sec"><div class="wrap twocol"><article><div class="emergency-card"><h2>When a failed water heater is an emergency</h2><span class="sr-only">.</span><p>A tank leaking from its body cannot be repaired, and the water it releases can damage flooring, drywall and a finished basement within hours. A heater with no hot water in January is also urgent for a household with children or elderly residents.</p><ol><li>Switch off the breaker or set the gas control to off.</li><li>Close the cold-water supply valve above the tank.</li><li>Open a hot tap upstairs to break the vacuum, then drain the tank through its valve if water is still flowing.</li><li>Photograph the unit, the label with its age, and any damage.</li></ol><p>Replacement the same day is possible when a unit of the right size is available and a plumber is free. If a replacement must be ordered, we can make the leak safe and set a date rather than leave you with a flooded floor.</p></div>
+<section class="sec"><div class="wrap twocol"><article><div class="emergency-card" data-dispatch-trim-previous data-dispatch-edge="end"><h2>When a failed water heater is an emergency</h2><span class="sr-only">.</span><p>A tank leaking from its body cannot be repaired, and the water it releases can damage flooring, drywall and a finished basement within hours. A heater with no hot water in January is also urgent for a household with children or elderly residents.</p><ol><li>Switch off the breaker or set the gas control to off.</li><li>Close the cold-water supply valve above the tank.</li><li>Open a hot tap upstairs to break the vacuum, then drain the tank through its valve if water is still flowing.</li><li>Photograph the unit, the label with its age, and any damage.</li></ol><p>Replacement the same day is possible when a unit of the right size is available and a plumber is free. If a replacement must be ordered, we can make the leak safe and set a date rather than leave you with a flooded floor.</p></div>
 
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Is it time to replace the heater?</strong><p class="body-dispatch-text">Mention its age, fuel type and whether you still have any hot water.</p></div><a class="body-dispatch-call" href="tel:16038159179">Call (603) 815-9179</a></section>
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service" data-dispatch-tighten data-dispatch-trim-top><div class="body-dispatch-copy"><strong class="body-dispatch-label">Is it time to replace the heater?</strong><p class="body-dispatch-text">Mention its age, fuel type and whether you still have any hot water.</p></div><a class="body-dispatch-call" href="tel:16038159179">Call (603) 815-9179</a></section>
 <section class="leadsmart-intake" id="leadsmart-intake-brand" aria-labelledby="leadsmart-intake-brand-title">
 <h2 id="leadsmart-intake-brand-title">What is on the tank label?</h2>
 <p>A. O. Smith, Rheem and Bradford White are examples of tank water heater brands. Mention the brand already installed and whether the tank uses gas or electricity. You do not have to choose a replacement brand before calling.</p>

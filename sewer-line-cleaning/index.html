@@ -62,6 +62,24 @@ section#body-dispatch>a.body-dispatch-call {color:#fff!important;background:#204
 section#body-dispatch>a.body-dispatch-call:hover,section#body-dispatch>a.body-dispatch-call:focus-visible {color:#fff!important;background:#162f3c!important}
 section#body-dispatch>a.body-dispatch-call:focus-visible {outline:2px solid white!important;outline-offset:2px;box-shadow:0 0 0 5px #273743!important}
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-trim-previous] { padding-block-end:clamp(.8rem,1.18vw,1.05rem) !important; margin-block-end:0 !important; }
+[data-dispatch-trim-next] { padding-block-start:clamp(.8rem,1.18vw,1.05rem) !important; margin-block-start:0 !important; }
+[data-dispatch-trim-top] { margin-block-start:clamp(.5rem,.8vw,.8rem) !important; }
+[data-dispatch-trim-end] { margin-block-end:clamp(.5rem,.8vw,.8rem) !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -98,9 +116,9 @@ section#body-dispatch>a.body-dispatch-call:focus-visible {outline:2px solid whit
 <div class="pagehead has-hero"><img alt="Gloved arm feeding a blue cleaning cable into a brick-lined sewer access pit" class="hero-bg" decoding="async" fetchpriority="high" height="1067" src="/img/sewer-line-cleaning.webp" width="1600"/><div class="wrap"><nav aria-label="Breadcrumb" class="crumbs"><ol><li><a href="/">Home</a></li><li><a href="/plumbing-services/">Plumbing Services</a></li><li aria-current="page">Sewer Line Cleaning</li></ol></nav><span class="sr-only">.</span><div class="badge-row"><span class="badge">24/7 Emergency Line Open</span><span class="sr-only">.</span></div><h1>Emergency Sewer Line Cleaning in Bedford, NH</h1>
 <div class="service-hero-early-call"><a class="btn" href="tel:16038159179">Call (603) 815-9179</a></div>
 <p class="service-hero-intake">When you call, tell us which drains started backing up and whether this has happened before.</p><span class="sr-only">.</span><p class="lede">When every drain in the house is slow or sewage is rising from the lowest floor drain, the main line is blocked and the situation is urgent. Our 24/7 line takes the call at any hour, and while you wait you should stop using water and keep belongings off the floor.</p><p class="lede">Sewer line cleaning is the clearing of the main drain that carries all of a home's waste out to the street or septic tank, using a large cable machine or a hydro jet. In Bedford, NH it is a different job from clearing a single sink.</p><div class="hero-ctas"><a class="btn" href="tel:16038159179">Call (603) 815-9179</a><span class="sr-only">.</span></div></div></div>
-<section class="sec"><div class="wrap twocol"><article><div class="emergency-card"><h2>When a main line blockage is an emergency</h2><span class="sr-only">.</span><p>A blocked main does not give warning. It starts as a gurgle and ends as water on the floor.</p><ul class="icon-list"><li><span>The lowest floor drain or shower overflows when you flush upstairs.</span></li><li><span>Toilets, sinks and tubs all drain slowly or gurgle together.</span></li><li><span>Water or sewage backs up after laundry or a dishwasher cycle.</span></li><li><span>A sewage smell near the cleanout or in the basement.</span></li></ul><p>Call at any hour and mention the backup, because it moves the call up the list. Same-day service is offered when a plumber is free, including nights and weekends.</p><ol><li>Stop using water throughout the house.</li><li>Do not flush toilets or run the washing machine.</li><li>Keep people and pets away from any standing water.</li><li>Find your cleanout if you can, but do not open it under pressure without help.</li></ol></div>
+<section class="sec"><div class="wrap twocol"><article><div class="emergency-card" data-dispatch-trim-previous data-dispatch-edge="end"><h2>When a main line blockage is an emergency</h2><span class="sr-only">.</span><p>A blocked main does not give warning. It starts as a gurgle and ends as water on the floor.</p><ul class="icon-list"><li><span>The lowest floor drain or shower overflows when you flush upstairs.</span></li><li><span>Toilets, sinks and tubs all drain slowly or gurgle together.</span></li><li><span>Water or sewage backs up after laundry or a dishwasher cycle.</span></li><li><span>A sewage smell near the cleanout or in the basement.</span></li></ul><p>Call at any hour and mention the backup, because it moves the call up the list. Same-day service is offered when a plumber is free, including nights and weekends.</p><ol><li>Stop using water throughout the house.</li><li>Do not flush toilets or run the washing machine.</li><li>Keep people and pets away from any standing water.</li><li>Find your cleanout if you can, but do not open it under pressure without help.</li></ol></div>
 
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Is the sewer backing up again?</strong><p class="body-dispatch-text">Tell us where it comes up and how recently the line was cleared.</p></div><a class="body-dispatch-call" href="tel:16038159179">Call (603) 815-9179</a></section>
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service" data-dispatch-tighten data-dispatch-trim-top><div class="body-dispatch-copy"><strong class="body-dispatch-label">Is the sewer backing up again?</strong><p class="body-dispatch-text">Tell us where it comes up and how recently the line was cleared.</p></div><a class="body-dispatch-call" href="tel:16038159179">Call (603) 815-9179</a></section>
 <section class="leadsmart-intake" id="leadsmart-intake-s0" aria-labelledby="leadsmart-intake-s0-title">
 <h2 id="leadsmart-intake-s0-title">Emergency sewer backups, odors and roots</h2>
 <p>For an emergency sewer backup, tell us whether sewage comes up through a basement drain, bathtub or shower, and whether using another fixture sets it off. Say if there is a sewer odor without standing water. For repeat clogs, mention whether a prior camera visit found roots and whether you are calling about root removal or another inspection.</p>
